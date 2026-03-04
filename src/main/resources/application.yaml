@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: ExpenseTracker
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/expense_tracker
+    username: root
+    password: Sql123
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+server:
+  port: 8080
